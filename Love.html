@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>For Nihel ❤️</title>
+
+
+    <style>
+
+        @import url(
+            'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'
+        );
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+
+            min-height: 100vh;
+
+            font-family:
+                'Poppins',
+                sans-serif;
+
+            color: white;
+
+            background:
+                radial-gradient(
+                    circle at 20% 10%,
+                    rgba(255,130,160,.45),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 80% 90%,
+                    rgba(190,120,255,.4),
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #ff758f,
+                    #ff7eb3,
+                    #b388eb
+                );
+
+            overflow-x: hidden;
+        }
+
+
+        /* HEARTS */
+
+        #hearts {
+
+            position: fixed;
+
+            inset: 0;
+
+            pointer-events: none;
+
+            overflow: hidden;
+
+            z-index: 1;
+        }
+
+
+        .heart {
+
+            position: absolute;
+
+            bottom: -40px;
+
+            color:
+                rgba(255,255,255,.65);
+
+            animation:
+                floatHeart linear forwards;
+        }
+
+
+        @keyframes floatHeart {
+
+            0% {
+
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity: 0;
+            }
+
+            15% {
+                opacity: 1;
+            }
+
+            100% {
+
+                transform:
+                    translateY(-110vh)
+                    rotate(360deg);
+
+                opacity: 0;
+            }
+        }
+
+
+        /* CONTAINER */
+
+        .container {
+
+            width:
+                min(92%,720px);
+
+            margin:
+                auto;
+
+            padding:
+                60px 0;
+
+            position:
+                relative;
+
+            z-index: 2;
+        }
+
+
+        /* HEADER */
+
+        .top {
+
+            text-align:
+                center;
+
+            margin-bottom:
+                30px;
+        }
+
+
+        .emoji {
+
+            font-size:
+                55px;
+
+            margin-bottom:
+                10px;
+
+            animation:
+                heartbeat 1.5s infinite;
+        }
+
+
+        @keyframes heartbeat {
+
+            0%,100% {
+                transform:
+                    scale(1);
+            }
+
+            50% {
+                transform:
+                    scale(1.12);
+            }
+        }
+
+
+        .small-title {
+
+            font-size:
+                11px;
+
+            letter-spacing:
+                3px;
+
+            opacity:
+                .75;
+
+            margin-bottom:
+                15px;
+        }
+
+
+        h1 {
+
+            font-size:
+                clamp(45px,10vw,75px);
+
+            line-height:
+                1;
+
+            text-shadow:
+                0 8px 30px
+                rgba(0,0,0,.15);
+        }
+
+
+        h1 span {
+
+            text-shadow:
+                0 0 20px
+                rgba(255,255,255,.8),
+
+                0 0 50px
+                rgba(255,80,140,.6);
+        }
+
+
+        /* LETTER */
+
+        .letter {
+
+            background:
+                rgba(255,255,255,.95);
+
+            color:
+                #555;
+
+            border-radius:
+                28px;
+
+            padding:
+                38px;
+
+            line-height:
+                1.9;
+
+            box-shadow:
+                0 25px 70px
+                rgba(0,0,0,.2);
+
+            position:
+                relative;
+
+            animation:
+                fadeUp .8s ease;
+        }
+
+
+        @keyframes fadeUp {
+
+            from {
+
+                opacity:
+                    0;
+
+                transform:
+                    translateY(25px);
+            }
+
+            to {
+
+                opacity:
+                    1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+
+        .letter::before {
+
+            content:
+                "♥";
+
+            position:
+                absolute;
+
+            top:
+                18px;
+
+            right:
+                25px;
+
+            font-size:
+                25px;
+
+            color:
+                #ff7aa2;
+        }
+
+
+        .letter p {
+            margin-bottom:
+                20px;
+        }
+
+
+        .hello {
+
+            font-size:
+                20px;
+
+            font-weight:
+                600;
+
+            color:
+                #ff4f81;
+        }
+
+
+        .highlight {
+
+            text-align:
+                center;
+
+            font-size:
+                25px;
+
+            font-weight:
+                700;
+
+            color:
+                #ff4f81;
+
+            margin:
+                30px 0 !important;
+        }
+
+
+        .signature {
+
+            text-align:
+                right;
+
+            font-style:
+                italic;
+
+            color:
+                #999;
+
+            margin-top:
+                30px;
+        }
+
+
+        /* QUESTION */
+
+        .question {
+
+            margin-top:
+                30px;
+
+            padding:
+                30px 20px;
+
+            text-align:
+                center;
+
+            background:
+                rgba(255,255,255,.13);
+
+            border:
+                1px solid
+                rgba(255,255,255,.25);
+
+            border-radius:
+                25px;
+
+            backdrop-filter:
+                blur(15px);
+        }
+
+
+        .question p {
+
+            font-size:
+                14px;
+
+            opacity:
+                .85;
+        }
+
+
+        .question h2 {
+
+            font-size:
+                clamp(20px,5vw,28px);
+
+            margin:
+                10px 0 25px;
+        }
+
+
+        /* BUTTONS */
+
+        .buttons {
+
+            position:
+                relative;
+
+            min-height:
+                80px;
+
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            align-items:
+                center;
+
+            gap:
+                15px;
+        }
+
+
+        button {
+
+            border:
+                none;
+
+            padding:
+                14px 25px;
+
+            border-radius:
+                50px;
+
+            font-family:
+                inherit;
+
+            font-weight:
+                600;
+
+            cursor:
+                pointer;
+
+            transition:
+                .25s;
+        }
+
+
+        .yes {
+
+            background:
+                #ff4f81;
+
+            color:
+                white;
+
+            box-shadow:
+                0 8px 25px
+                rgba(255,79,129,.4);
+        }
+
+
+        .yes:hover {
+
+            transform:
+                scale(1.08);
+        }
+
+
+        .no {
+
+            background:
+                white;
+
+            color:
+                #777;
+
+            position:
+                relative;
+        }
+
+
+        /* BACK */
+
+        .back {
+
+            display:
+                block;
+
+            width:
+                fit-content;
+
+            margin:
+                25px auto 0;
+
+            color:
+                white;
+
+            text-decoration:
+                none;
+
+            font-size:
+                13px;
+
+            opacity:
+                .7;
+        }
+
+
+        .back:hover {
+            opacity:
+                1;
+        }
+
+
+        /* POPUP */
+
+        .overlay {
+
+            position:
+                fixed;
+
+            inset:
+                0;
+
+            display:
+                none;
+
+            justify-content:
+                center;
+
+            align-items:
+                center;
+
+            padding:
+                20px;
+
+            background:
+                rgba(20,5,20,.7);
+
+            backdrop-filter:
+                blur(7px);
+
+            z-index:
+                100;
+        }
+
+
+        .popup {
+
+            width:
+                min(100%,430px);
+
+            background:
+                white;
+
+            color:
+                #555;
+
+            border-radius:
+                28px;
+
+            padding:
+                35px 25px;
+
+            text-align:
+                center;
+
+            box-shadow:
+                0 30px 80px
+                rgba(0,0,0,.3);
+
+            animation:
+                popupIn .35s ease;
+        }
+
+
+        @keyframes popupIn {
+
+            from {
+
+                opacity:
+                    0;
+
+                transform:
+                    scale(.7);
+            }
+
+            to {
+
+                opacity:
+                    1;
+
+                transform:
+                    scale(1);
+            }
+        }
+
+
+        .big-emoji {
+
+            font-size:
+                55px;
+
+            margin-bottom:
+                10px;
+        }
+
+
+        .popup h2 {
+
+            color:
+                #ff4f81;
+
+            margin-bottom:
+                15px;
+        }
+
+
+        .popup p {
+
+            line-height:
+                1.7;
+
+            font-size:
+                14px;
+
+            margin-bottom:
+                22px;
+        }
+
+
+        .popup button {
+
+            background:
+                #ff4f81;
+
+            color:
+                white;
+        }
+
+
+        /* MOBILE */
+
+        @media(max-width:600px) {
+
+            .container {
+                padding:
+                    40px 0;
+            }
+
+            .letter {
+
+                padding:
+                    25px;
+
+                font-size:
+                    14px;
+
+                line-height:
+                    1.8;
+            }
+
+            .highlight {
+                font-size:
+                    21px;
+            }
+
+            .question {
+                padding:
+                    25px 15px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div id="hearts"></div>
+
+
+    <main class="container">
+
+
+        <!-- HEADER -->
+
+        <section class="top">
+
+            <div class="emoji">
+                💌
+            </div>
+
+            <div class="small-title">
+                OKAY... SATU LAGI
+            </div>
+
+            <h1>
+                For <span>Nihel</span> ❤️
+            </h1>
+
+        </section>
+
+
+        <!-- CONFESSION -->
+
+        <section class="letter">
+
+            <p class="hello">
+                Nihel,
+            </p>
+
+
+            <p>
+                Gua tau lu udah tau kalau gua suka sama lu.
+                Jadi sebenernya agak malu juga bikin beginian 😭
+            </p>
+
+
+            <p>
+                Dan ya...
+                ini kedua kalinya gua nyoba.
+            </p>
+
+
+            <p>
+                Gua nggak tau bakal berhasil atau nggak,
+                tapi daripada cuma dipendem,
+                mending gua bilang lagi sekalian.
+            </p>
+
+
+            <p>
+                Gua masih suka sama lu.
+            </p>
+
+
+            <p>
+                Sesimpel itu.
+            </p>
+
+
+            <p>
+                Kadang gua sendiri juga heran,
+                kenapa masih aja suka sama orang yang sama.
+                Tapi tiap ngobrol sama lu,
+                tiap liat lu,
+                atau bahkan cuma liat nama lu muncul,
+                gua tetep seneng sendiri.
+            </p>
+
+
+            <p>
+                Gua nggak bikin ini supaya lu merasa harus
+                suka balik sama gua.
+            </p>
+
+
+            <p>
+                Gua cuma pengen lu tahu kalau perasaan gua
+                masih sama.
+            </p>
+
+
+            <p class="highlight">
+                Gua masih milih lu, Nihel. ❤️
+            </p>
+
+
+            <p>
+                Kalau ternyata jawaban lu masih sama kayak sebelumnya,
+                gapapa.
+                Serius.
+            </p>
+
+
+            <p>
+                Tapi kalau ternyata ada sedikit kemungkinan
+                buat gua...
+                gua bakal seneng banget.
+            </p>
+
+
+            <p class="signature">
+                — dari gua yang masih aja suka sama lu :')
+            </p>
+
+        </section>
+
+
+        <!-- QUESTION -->
+
+        <section class="question">
+
+            <p>
+                Jadi setelah baca semuanya...
+            </p>
+
+
+            <h2>
+                Gua masih punya kesempatan nggak? 👀
+            </h2>
+
+
+            <div class="buttons">
+
+                <button
+                    class="yes"
+                    onclick="yesAnswer()">
+
+                    Iya ❤️
+
+                </button>
+
+
+                <button
+                    class="no"
+                    id="noButton">
+
+                    Enggak 😭
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <a
+            href="index.html"
+            class="back">
+
+            ← balik
+
+        </a>
+
+    </main>
+
+
+    <!-- YES POPUP -->
+
+    <div
+        class="overlay"
+        id="yesPopup">
+
+        <div class="popup">
+
+            <div class="big-emoji">
+                😭❤️
+            </div>
+
+
+            <h2>
+                SERIUS NIHEL??
+            </h2>
+
+
+            <p>
+                Gua kira bakal malu sendiri lagi 😭
+                <br><br>
+
+                Oke...
+                sekarang gua boleh seneng ya.
+            </p>
+
+
+            <div
+                style="
+                    font-size:22px;
+                    margin-bottom:20px;
+                ">
+
+                ❤️ 💗 ❤️ 💗 ❤️
+
+            </div>
+
+
+            <button onclick="closeYes()">
+                Hehe ❤️
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        /* FLOATING HEART */
+
+        const heartsContainer =
+            document.getElementById("hearts");
+
+
+        function createHeart() {
+
+            const heart =
+                document.createElement("div");
+
+            heart.className =
+                "heart";
+
+
+            const types = [
+                "♥",
+                "♡",
+                "❤",
+                "💗",
+                "💕"
+            ];
+
+
+            heart.textContent =
+                types[
+                    Math.floor(
+                        Math.random()
+                        * types.length
+                    )
+                ];
+
+
+            heart.style.left =
+                Math.random() * 100 + "%";
+
+
+            heart.style.fontSize =
+                (12 + Math.random() * 25)
+                + "px";
+
+
+            heart.style.animationDuration =
+                (5 + Math.random() * 6)
+                + "s";
+
+
+            heartsContainer.appendChild(
+                heart
+            );
+
+
+            setTimeout(() => {
+
+                heart.remove();
+
+            }, 12000);
+        }
+
+
+        setInterval(
+            createHeart,
+            450
+        );
+
+
+        /* TOMBOL ENGGAK KABUR */
+
+        const noButton =
+            document.getElementById(
+                "noButton"
+            );
+
+
+        let noCount = 0;
+
+
+        function moveNoButton() {
+
+            noCount++;
+
+
+            const messages = [
+
+                "Yakin? 😭",
+
+                "Coba lagi deh 👀",
+
+                "Masa enggak sih 🥺",
+
+                "Jangan pencet ini 😭",
+
+                "Salah tombol wkwk",
+
+                "Iya aja susah amat 😭",
+
+                "Hehehe nggak bisa ❤️"
+
+            ];
+
+
+            noButton.textContent =
+                messages[
+                    Math.min(
+                        noCount - 1,
+                        messages.length - 1
+                    )
+                ];
+
+
+            const x =
+                (Math.random() * 240) - 120;
+
+
+            const y =
+                (Math.random() * 140) - 70;
+
+
+            noButton.style.transform =
+                `translate(${x}px, ${y}px)`;
+        }
+
+
+        /* PC */
+
+        noButton.addEventListener(
+            "mouseenter",
+            moveNoButton
+        );
+
+
+        /* HP */
+
+        noButton.addEventListener(
+            "touchstart",
+            function(event) {
+
+                event.preventDefault();
+
+                moveNoButton();
+            }
+        );
+
+
+        /* CLICK */
+
+        noButton.addEventListener(
+            "click",
+            function(event) {
+
+                event.preventDefault();
+
+                moveNoButton();
+            }
+        );
+
+
+        /* IYA */
+
+        function yesAnswer() {
+
+            document.getElementById(
+                "yesPopup"
+            ).style.display =
+                "flex";
+
+
+            heartExplosion();
+        }
+
+
+        function closeYes() {
+
+            document.getElementById(
+                "yesPopup"
+            ).style.display =
+                "none";
+        }
+
+
+        /* HEART EXPLOSION */
+
+        function heartExplosion() {
+
+            for (
+                let i = 0;
+                i < 40;
+                i++
+            ) {
+
+                const heart =
+                    document.createElement("div");
+
+
+                heart.textContent =
+                    "♥";
+
+
+                heart.style.position =
+                    "fixed";
+
+
+                heart.style.left =
+                    "50%";
+
+
+                heart.style.top =
+                    "50%";
+
+
+                heart.style.zIndex =
+                    "200";
+
+
+                heart.style.pointerEvents =
+                    "none";
+
+
+                heart.style.color =
+                    [
+                        "#ff4f81",
+                        "#ff8fab",
+                        "#ffffff",
+                        "#ff3366"
+                    ][
+                        Math.floor(
+                            Math.random() * 4
+                        )
+                    ];
+
+
+                heart.style.fontSize =
+                    (15 + Math.random() * 25)
+                    + "px";
+
+
+                const x =
+                    (Math.random() - .5)
+                    * window.innerWidth;
+
+
+                const y =
+                    (Math.random() - .5)
+                    * window.innerHeight;
+
+
+                heart.animate(
+
+                    [
+                        {
+                            transform:
+                                "translate(-50%,-50%) scale(0)",
+
+                            opacity: 1
+                        },
+
+                        {
+                            transform:
+                                `translate(
+                                    calc(-50% + ${x}px),
+                                    calc(-50% + ${y}px)
+                                )
+                                rotate(
+                                    ${Math.random() * 720}deg
+                                )
+                                scale(1.3)`,
+
+                            opacity: 0
+                        }
+                    ],
+
+                    {
+                        duration:
+                            1800 +
+                            Math.random() * 1000,
+
+                        easing:
+                            "cubic-bezier(.2,.8,.2,1)"
+                    }
+                );
+
+
+                document.body.appendChild(
+                    heart
+                );
+
+
+                setTimeout(() => {
+
+                    heart.remove();
+
+                }, 3000);
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>
